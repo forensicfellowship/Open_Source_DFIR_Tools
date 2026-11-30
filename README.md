@@ -383,6 +383,7 @@ Tools for documenting investigations, tracking case progress, and generating for
 | [Autopsy](https://github.com/sleuthkit/autopsy) | Includes built-in HTML/Excel report generation from investigation findings, tagged artifacts, and keyword search results. | Java |
 | [Plaso + Timesketch](https://github.com/google/timesketch) | Timesketch includes export and report generation from annotated timeline analysis results. | Python |
 | [TheHive](https://github.com/TheHive-Project/TheHive) | Case management with built-in report templates, timeline views, and MITRE ATT&CK tagging for post-incident documentation. | Scala |
+| [H1DR4 Agent Toolkit](https://github.com/nativ3ai/H1DR4) | MIT-licensed client for retrieving public case timelines and their cited evidence as JSON, for source checking and reporting. Uses the hosted H1DR4 API. | JavaScript |
 
 ---
 
